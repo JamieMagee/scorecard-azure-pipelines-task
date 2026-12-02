@@ -3,7 +3,7 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { type TestContext, test } from "node:test";
-import { create } from "tar/create";
+import { create } from "tar";
 import { extractScorecardArchive } from "./extract.mts";
 
 async function testDirectory(t: TestContext): Promise<string> {

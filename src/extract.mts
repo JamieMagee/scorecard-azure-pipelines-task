@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
-import { extract } from "tar/extract";
+import { extract } from "tar";
 
 export interface ExtractedScorecard {
   directory: string;
@@ -21,7 +21,6 @@ export async function extractScorecardArchive(
     await extract({
       file: archivePath,
       cwd: directory,
-      gzip: true,
       filter: (file) => file.startsWith("scorecard"),
     });
 
