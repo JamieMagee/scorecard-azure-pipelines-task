@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       tar:
-        specifier: 8.0.3
-        version: 8.0.3
+        specifier: 8.0.4
+        version: 8.0.4
     devDependencies:
       '@biomejs/biome':
         specifier: 2.6.9
@@ -1413,8 +1413,8 @@ packages:
   tar-stream@3.2.1:
     resolution: {integrity: sha512-nqsEO8zLZJvrOMdEwkA0QdCLFbetHMn95Zqu4fKwX+hkaTWJPZZOrxx/PwtxoK0MMGQmBQNRW3CPs8IFYQz4cQ==}
 
-  tar@8.0.3:
-    resolution: {integrity: sha512-S+Gnl5H2+dD5DF7h4e6BOftgFcCqPv3rDRXCvhPLPeX7o2hnQ/aCax5bjdzRBb886xvBGR1vs+wHComyXbnRhQ==}
+  tar@8.0.4:
+    resolution: {integrity: sha512-efl2GHJOnqAV5jVrxbM8T3KrLyCAdcwtqF7tJOEJAe1S8rUJSkGrPu6nSZLJP6/KE7U2hDpMcktnKLx3iPwcZQ==}
     engines: {node: '>=22'}
 
   teex@1.0.1:
@@ -2939,7 +2939,7 @@ snapshots:
       - bare-buffer
       - react-native-b4a
 
-  tar@8.0.3: {}
+  tar@8.0.4: {}
 
   teex@1.0.1:
     dependencies:
