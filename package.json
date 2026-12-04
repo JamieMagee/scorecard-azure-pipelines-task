@@ -17,7 +17,7 @@
   },
   "packageManager": "pnpm@11.14.0",
   "dependencies": {
-    "tar": "8.0.3"
+    "tar": "8.0.4"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.9",
